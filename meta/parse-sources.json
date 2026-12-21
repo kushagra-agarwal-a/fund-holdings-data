@@ -1,7 +1,7 @@
 {
   "version": 1,
   "fingerprint": "git:425b0f11f7511bca",
-  "updated_at": "2026-12-20T14:22:14.880Z",
+  "updated_at": "2026-12-21T13:44:11.876Z",
   "slices": {
     "fortnightly/2026-10-31": {
       "360-one-mutual-fund": "4debe2c5626613c8d645db5ba93a539570c840fdebb23ac14baa1d9c38216b36",
@@ -308,7 +308,7 @@
       "canara-robeco-mutual-fund": "32c18267065d544ba1aedaffc03ff9e3d6e0a70c300dabb755f6ccfa7d80f8e0",
       "capitalmind-mutual-fund": "09be1e53f953f95d04ea1d93e122d87e11182bd062d395f9c2643100c1219157",
       "choice-mutual-fund": "227e48b5a3664d6c4e0fad8a33bced6470f065451ec7b751478227981be71811",
-      "dsp-mutual-fund": "be57c2417fcd48d89c6fcff1a4189524cf9ad3ff87d390a38cb6d3b21818e84c",
+      "dsp-mutual-fund": "fcb9966d3485d847723463bcb3030bdda05fe98734e5cbd3a7bccbeb67af8503",
       "edelweiss-mutual-fund": "8bb076b620d17b9fa5c5eb6af3d4f1bf39f715a69c6c4e8bc7aaa74d7b939422",
       "franklin-templeton-mutual-fund": "f63adbf75199185add45ba1acf9110840514a22a213831f80247dde4b4a26019",
       "groww-mutual-fund": "11663cbdce5dc5e473a1d8ceb5188aa0d71ce99559fcb812960ae0dd8a8ead96",
@@ -339,7 +339,9 @@
       "union-mutual-fund": "aee3b1cb36ca3cb248d83c401b17777e0c4365e72c1cffe5c751879a6f838424",
       "whiteoak-capital-mutual-fund": "6815f92caf29d6f07e4a1d1752b2a0535569c1f1d64fc6fb1fb165d86af18bff",
       "zerodha-mutual-fund": "63b3d3bb7c7a7f9d71df800c7720fe1fb56038f0a21b12caf952c5077f92586f",
-      "nj-mutual-fund": "37631da4ac3aafdef522d696fe79aa49f36ea58384310c6f51c83f967d734577"
+      "nj-mutual-fund": "37631da4ac3aafdef522d696fe79aa49f36ea58384310c6f51c83f967d734577",
+      "motilal-oswal-mutual-fund": "b3f3f417106cd67ed7b0fcddc68019ccd940647aa5f2bd8922ef18585b0bf375",
+      "quantum-mutual-fund": "34de60d1669e987aa3e7b82483a1337718ef84d55728b2e12dfbf4fa87728410"
     }
   },
   "urls": {
@@ -644,7 +646,7 @@
       "baroda-bnp-paribas-mutual-fund": "815e331bc85ffc8af02648cd",
       "canara-robeco-mutual-fund": "08705ffbc1d419f0397648ce",
       "choice-mutual-fund": "2f46f11f0274a76416043524",
-      "dsp-mutual-fund": "949b139abcd2f6b6d322b80c",
+      "dsp-mutual-fund": "cf5c5abffd910d00ce167683",
       "edelweiss-mutual-fund": "9c4aa2715c436a5d306aae47",
       "franklin-templeton-mutual-fund": "98b4f65929ddcdbe0a8fd85f",
       "groww-mutual-fund": "aa76f395fbeee113c9fba50d",
@@ -674,7 +676,9 @@
       "union-mutual-fund": "f284c1e472d4a4b845ce6d80",
       "whiteoak-capital-mutual-fund": "4966be5a71249eac32da8d94",
       "zerodha-mutual-fund": "8dc0b2a720e4bf8db189e85c",
-      "nj-mutual-fund": "70d9b27a67dd3d22c1128112"
+      "nj-mutual-fund": "70d9b27a67dd3d22c1128112",
+      "motilal-oswal-mutual-fund": "1ff1cb2ef2ad67a568713253",
+      "quantum-mutual-fund": "9d721a3bea31bf640fdb542f"
     }
   }
 }
