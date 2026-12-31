@@ -1,7 +1,7 @@
 {
   "version": 1,
   "fingerprint": "git:425b0f11f7511bca",
-  "updated_at": "2026-12-27T14:13:02.310Z",
+  "updated_at": "2026-12-31T13:53:13.674Z",
   "slices": {
     "fortnightly/2026-10-31": {
       "360-one-mutual-fund": "4debe2c5626613c8d645db5ba93a539570c840fdebb23ac14baa1d9c38216b36",
@@ -342,6 +342,20 @@
       "nj-mutual-fund": "37631da4ac3aafdef522d696fe79aa49f36ea58384310c6f51c83f967d734577",
       "motilal-oswal-mutual-fund": "b3f3f417106cd67ed7b0fcddc68019ccd940647aa5f2bd8922ef18585b0bf375",
       "quantum-mutual-fund": "34de60d1669e987aa3e7b82483a1337718ef84d55728b2e12dfbf4fa87728410"
+    },
+    "fortnightly/2026-12-31": {
+      "abakkus-mutual-fund": "cc8f730240910778175add7ddf081d544b55fdb4636f90b1e6308311742f80ea",
+      "mahindra-manulife-mutual-fund": "6679e96003f9db76ef7f491bc234a1cbb7ff5fd20f362e5269426313075f4684",
+      "navi-mutual-fund": "d2ae3ddc3b8bc82bbe4e5f150ec6bb0f0717dd7abbaf4f6fbfb340daf8664949",
+      "nippon-india-mutual-fund": "2174ed27bb6c3f8c9cf08bea9fd72f253876ddc9e35c22cbcd42c63c5091be53",
+      "shriram-mutual-fund": "1eeb33eb960ee4f4c62dab06f2c41ebafd30b63c4072a9854062ed7c13dc5307",
+      "sundaram-mutual-fund": "34cc777fd07ca3112ad2dc8f5c9811964eb0480d089d82c24ba12366a3ded146",
+      "trust-mutual-fund": "944c2789868eed31f0d43a0be70fe3d60f0e91326033fddfa1e0199dee8d8d21",
+      "union-mutual-fund": "f9a231c9ce8306759852625e9c1c4049f2824021f67f2480264f602070402e48",
+      "whiteoak-capital-mutual-fund": "6815f92caf29d6f07e4a1d1752b2a0535569c1f1d64fc6fb1fb165d86af18bff"
+    },
+    "monthly/2026-12-31": {
+      "zerodha-mutual-fund": "0fe9c5815800a2366d61d7d198ac02b9e764e57f6fbdb81a87ddf5054c87c9f5"
     }
   },
   "urls": {
@@ -679,6 +693,20 @@
       "nj-mutual-fund": "70d9b27a67dd3d22c1128112",
       "motilal-oswal-mutual-fund": "1ff1cb2ef2ad67a568713253",
       "quantum-mutual-fund": "9d721a3bea31bf640fdb542f"
+    },
+    "fortnightly/2026-12-31": {
+      "abakkus-mutual-fund": "72a478b3715d298f65f30ade",
+      "mahindra-manulife-mutual-fund": "3d7fec8cedb9baba36e2dfd5",
+      "navi-mutual-fund": "fdb685e65474d8ee07444706",
+      "nippon-india-mutual-fund": "a9794e30c409ea7c9bfd5356",
+      "shriram-mutual-fund": "fa3762cef08b9440780b32ba",
+      "sundaram-mutual-fund": "6a67527c4ff6de437ba4558c",
+      "trust-mutual-fund": "2aaba3964738cd0def24f4d8",
+      "union-mutual-fund": "b937c266e5c83d44b1c8187b",
+      "whiteoak-capital-mutual-fund": "4966be5a71249eac32da8d94"
+    },
+    "monthly/2026-12-31": {
+      "zerodha-mutual-fund": "94d833cd861b1de43d5d1b81"
     }
   }
 }
