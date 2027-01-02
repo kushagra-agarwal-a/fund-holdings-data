@@ -1,7 +1,7 @@
 {
   "version": 1,
   "fingerprint": "git:425b0f11f7511bca",
-  "updated_at": "2027-01-01T13:46:19.529Z",
+  "updated_at": "2027-01-02T13:48:19.553Z",
   "slices": {
     "fortnightly/2026-10-31": {
       "360-one-mutual-fund": "4debe2c5626613c8d645db5ba93a539570c840fdebb23ac14baa1d9c38216b36",
@@ -354,7 +354,8 @@
       "union-mutual-fund": "f9a231c9ce8306759852625e9c1c4049f2824021f67f2480264f602070402e48",
       "whiteoak-capital-mutual-fund": "6815f92caf29d6f07e4a1d1752b2a0535569c1f1d64fc6fb1fb165d86af18bff",
       "groww-mutual-fund": "682289bc3ef885e96230ae7c1d963401b9adf1792f84189c8bc312565546355c",
-      "quantum-mutual-fund": "ba04d9b395797f7096664a662a6664440e6f962a9430b1eb0536ed53adffac88"
+      "quantum-mutual-fund": "ba04d9b395797f7096664a662a6664440e6f962a9430b1eb0536ed53adffac88",
+      "nj-mutual-fund": "f1e82c2a0c6795f0663f70199631c5d672f835a6d6fddb46c6febfeecbb0f09a"
     },
     "monthly/2026-12-31": {
       "zerodha-mutual-fund": "0fe9c5815800a2366d61d7d198ac02b9e764e57f6fbdb81a87ddf5054c87c9f5",
@@ -708,7 +709,8 @@
       "union-mutual-fund": "b937c266e5c83d44b1c8187b",
       "whiteoak-capital-mutual-fund": "4966be5a71249eac32da8d94",
       "groww-mutual-fund": "f2d7c8dd5d237641d0bba0b3",
-      "quantum-mutual-fund": "cde01a2d58b891f8d6394f1f"
+      "quantum-mutual-fund": "cde01a2d58b891f8d6394f1f",
+      "nj-mutual-fund": "63c46134b41b7242e85f87e5"
     },
     "monthly/2026-12-31": {
       "zerodha-mutual-fund": "94d833cd861b1de43d5d1b81",
